@@ -1,0 +1,14 @@
+{
+  "version": "1.0",
+  "appId": "c9bc994a-ff00-4593-92ad-51e9e94259f0",
+  "appDisplayName": "MizAI Master Data Hub",
+  "region": "prod",
+  "environmentId": "a495bee5-38e7-e0bd-a8de-8b4a40677003",
+  "description": "Master data hub for Mizkan America",
+  "buildPath": "./dist",
+  "buildEntryPoint": "index.html",
+  "localAppUrl": "http://localhost:3000",
+  "logoPath": "Default",
+  "connectionReferences": {},
+  "databaseReferences": {}
+}

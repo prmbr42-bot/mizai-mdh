@@ -1,5 +1,5 @@
 import React from 'react';
-import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
+import { HashRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { DraftProvider } from './context/DraftContext';
 import { AppShell } from './components/layout/AppShell';
 import { HomePage } from './pages/home/HomePage';
@@ -11,7 +11,7 @@ import './styles/globals.css';
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <DraftProvider>
         <AppShell>
           <Routes>
@@ -31,6 +31,6 @@ export default function App() {
           </Routes>
         </AppShell>
       </DraftProvider>
-    </BrowserRouter>
+    </HashRouter>
   );
 }

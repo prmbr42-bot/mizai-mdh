@@ -3,9 +3,7 @@ import react from '@vitejs/plugin-react';
 
 export default defineConfig({
   plugins: [react()],
+  base: './',
   server: { port: 3000 },
   build: { outDir: 'dist', sourcemap: true },
-  define: {
-    'import.meta.env.VITE_D365_BASE_URL': JSON.stringify(process.env.VITE_D365_BASE_URL ?? '')
-  }
 });

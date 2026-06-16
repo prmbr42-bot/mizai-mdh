@@ -3,7 +3,7 @@ import type { D365ODataResponse } from '../types';
 
 // ─── Config ───────────────────────────────────────────────────────────────── //
 // Set via environment variable or Power Platform SDK context
-const D365_BASE_URL = (import.meta as unknown as Record<string, Record<string, string>>).env?.VITE_D365_BASE_URL ?? '';
+const D365_BASE_URL = import.meta.env.VITE_D365_BASE_URL || 'https://mizkan-training.operations.dynamics.com';
 
 // ─── Types ────────────────────────────────────────────────────────────────── //
 interface ODataQueryOptions {
